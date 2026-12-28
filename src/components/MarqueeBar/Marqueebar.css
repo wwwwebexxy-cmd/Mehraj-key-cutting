@@ -1,0 +1,108 @@
+.brands-section {
+  overflow: hidden;
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.brands-heading {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.brands-eyebrow {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: var(--accent-secondary);
+  font-family: 'Outfit', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.brands-heading .section-title {
+  margin-bottom: 10px;
+}
+
+.brands-heading p {
+  max-width: 600px;
+  margin: 0 auto;
+  color: var(--text-secondary);
+  font-size: 16px;
+}
+
+.marquee-window {
+  overflow: hidden;
+  width: 100%;
+  padding: 4px 0 8px;
+  outline: none;
+}
+
+.marquee-window:focus-visible {
+  outline: 2px solid var(--accent-secondary);
+  outline-offset: -2px;
+}
+
+.marquee-track {
+  display: flex;
+  align-items: stretch;
+  width: max-content;
+  animation: marquee-scroll 36s linear infinite;
+  will-change: transform;
+}
+
+.marquee-window:hover .marquee-track,
+.marquee-window:focus .marquee-track,
+.marquee-window:focus-within .marquee-track {
+  animation-play-state: paused;
+}
+
+.brand-lap {
+  display: flex;
+  align-items: stretch;
+  gap: 14px;
+  padding-right: 14px;
+}
+
+.brand-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 154px;
+  min-height: 74px;
+  padding: 14px 22px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  font-family: 'Outfit', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-align: center;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.brand-card:hover {
+  border-color: var(--border-hover);
+  color: var(--accent-secondary);
+}
+
+@keyframes marquee-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@media (max-width: 600px) {
+  .brands-heading { margin-bottom: 24px; }
+  .brands-heading p { font-size: 14px; }
+  .brand-card { min-width: 132px; min-height: 64px; font-size: 13px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-window { overflow-x: auto; }
+  .marquee-track { animation: none; }
+  .brand-lap[aria-hidden="true"] { display: none; }
+}

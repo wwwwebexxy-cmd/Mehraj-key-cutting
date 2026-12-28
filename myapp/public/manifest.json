@@ -1,0 +1,16 @@
+{
+  "short_name": "Mehraj Keys",
+  "name": "Mehraj Key Cutting and Lock Fixing",
+  "icons": [
+    {
+      "src": "assets/mehraj-white.png",
+      "type": "image/png",
+      "sizes": "2168x725",
+      "purpose": "any"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0a0a0a",
+  "background_color": "#0a0a0a"
+}
