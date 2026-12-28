@@ -342,3 +342,29 @@
     font-size: 0.72rem;
   }
 }
+
+/* Keep tall slide copy clear of the fixed navbar in short viewports. */
+@media (max-height: 760px) {
+  .swiper-slide {
+    padding-top: 96px;
+    padding-bottom: 24px;
+  }
+
+  .slide-subtitle {
+    margin-bottom: 18px;
+  }
+
+  .slide-title {
+    margin-bottom: 24px;
+  }
+
+  .slide-text {
+    margin-bottom: 28px;
+  }
+}
+
+@media (min-width: 769px) and (max-height: 760px) {
+  .slide-title {
+    font-size: clamp(3.5rem, 5vw, 5rem);
+  }
+}

@@ -6,6 +6,7 @@ import ServiceAreasPage from './pages/ServiceAreasPage/ServiceAreasPage';
 import ContactPage from './pages/ContactPage/ContactPage';
 import ScrollToTop from './components/ScrollToTop/ScrollToTop';
 import PageLoader from './components/PageLoader/PageLoader';
+import WhatsAppButton from './components/WhatsAppButton/WhatsAppButton';
 import './App.css';
 
 function App() {
@@ -20,6 +21,7 @@ function App() {
         <Route path="/products" element={<Navigate to="/#services" replace />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
+      <WhatsAppButton />
       <ScrollToTop />
       <Footer />
     </Router>
