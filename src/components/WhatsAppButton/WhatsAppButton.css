@@ -15,6 +15,7 @@
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35), 0 0 24px var(--accent-glow);
   text-decoration: none;
   transition: transform 0.25s ease, box-shadow 0.25s ease;
+  border: currentColor;
 }
 
 .floating-whatsapp svg {

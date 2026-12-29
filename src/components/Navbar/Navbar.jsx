@@ -68,10 +68,10 @@ const Navbar = () => {
                     <Link to="/" className="logo" onClick={closeMenu} aria-label={`${BUSINESS.displayName} home`}>
                         <img
                             className="logo-space"
-                            src="/mehraj-white.png"
+                            src="/mehraj-key-new.png"
                             alt={BUSINESS.displayName}
-                            width="2168"
-                            height="725"
+                            width="2172"
+                            height="724"
                         />
                     </Link>
                 </motion.div>

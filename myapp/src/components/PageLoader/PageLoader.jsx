@@ -20,7 +20,7 @@ const PageLoader = () => {
       <div className="loader-content">
         <div className="loader-circle"></div>
         <div className="loader-logo-container">
-          <img src="/assets/mehraj-white.png" alt={BUSINESS.displayName} className="loader-logo" width="2168" height="725" />
+          <img src="/assets/mehraj-key-new.png" alt={BUSINESS.displayName} className="loader-logo" width="2172" height="724" />
         </div>
       </div>
     </div>

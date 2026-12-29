@@ -9,7 +9,7 @@ const Footer = () => (
             <div className="footer-top">
                 <div className="footer-brand">
                     <Link to="/" className="logo" aria-label={BUSINESS.displayName + ' home'}>
-                        <img src="/assets/mehraj-white.png" alt={BUSINESS.displayName} className="footer-logo-img" width="2168" height="725" />
+                        <img src="/assets/mehraj-key-new.png" alt={BUSINESS.displayName} className="footer-logo-img" width="2172" height="724" />
                     </Link>
                     <p>Key cutting, lock fixing, and vehicle key assistance in Al Hyle, Fujairah. Established in {BUSINESS.established}.</p>
                 </div>

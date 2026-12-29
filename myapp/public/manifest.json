@@ -3,9 +3,9 @@
   "name": "Mehraj Key Cutting and Lock Fixing",
   "icons": [
     {
-      "src": "assets/mehraj-white.png",
+      "src": "assets/mehraj-key-new.png",
       "type": "image/png",
-      "sizes": "2168x725",
+      "sizes": "2172x724",
       "purpose": "any"
     }
   ],

@@ -38,7 +38,7 @@ const Navbar = () => {
         <nav className={`navbar ${scrolled ? 'scrolled' : ''}`} id="navbar">
             <div className="navbar-container">
                 <Link to="/" className="logo" onClick={closeMenu}>
-                    <img src="/assets/mehraj-white.png" alt={BUSINESS.displayName} className="logo-img" width="2168" height="725" />
+                    <img src="/assets/mehraj-key-new.png" alt={BUSINESS.displayName} className="logo-img" width="2172" height="724" />
                 </Link>
 
                 <div className={`nav-backdrop ${menuOpen ? 'open' : ''}`} onClick={closeMenu}></div>

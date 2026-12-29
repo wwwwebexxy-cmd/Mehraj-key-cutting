@@ -17,10 +17,10 @@ const Footer = () => {
                         <Link to="/" className="logo footer-logo-link" aria-label={`${BUSINESS.displayName} home`}>
                             <img
                                 className="footer-logo-space"
-                                src="/mehraj-white.png"
+                                src="/mehraj-key-new.png"
                                 alt={BUSINESS.displayName}
-                                width="2168"
-                                height="725"
+                                width="2172"
+                                height="724"
                             />
                         </Link>
                         <p>Key cutting, lock fixing, and vehicle key assistance in Al Hyle, Fujairah. Established in {BUSINESS.established}.</p>
