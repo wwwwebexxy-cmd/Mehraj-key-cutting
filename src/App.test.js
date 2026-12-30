@@ -22,16 +22,31 @@ test('home renders all eight Mehraj services and service-specific WhatsApp links
   expect(decodeURIComponent(enquiryLinks[0].getAttribute('href'))).toContain('Key Cutting');
 });
 
+test('all home call links dial the new business number', () => {
+  renderAt('/');
+
+  const callLinks = screen.getAllByRole('link').filter((link) => link.getAttribute('href')?.startsWith('tel:'));
+  expect(callLinks.length).toBeGreaterThan(0);
+  callLinks.forEach((link) => expect(link.getAttribute('href')).toBe('tel:0581166941'));
+  expect(screen.getByRole('link', { name: /call now/i })).toHaveAttribute('href', 'tel:0581166941');
+});
+
 test('service areas expose the approved address and maps link', () => {
   renderAt('/service-areas');
 
   expect(screen.getByRole('heading', { name: /al hyle, fujairah/i })).toBeInTheDocument();
   expect(screen.getByText('Opposite Big Mart, G Block')).toBeInTheDocument();
   expect(screen.getAllByRole('link', { name: /google maps/i })[0].getAttribute('href')).toContain('google.com/maps');
+  const callLinks = screen.getAllByRole('link').filter((link) => link.getAttribute('href')?.startsWith('tel:'));
+  expect(callLinks.length).toBeGreaterThan(0);
+  callLinks.forEach((link) => expect(link.getAttribute('href')).toBe('tel:0581166941'));
 });
 
 test('contact form opens a correctly encoded WhatsApp enquiry', () => {
   renderAt('/contact');
+  const callLinks = screen.getAllByRole('link').filter((link) => link.getAttribute('href')?.startsWith('tel:'));
+  expect(callLinks.length).toBeGreaterThan(0);
+  callLinks.forEach((link) => expect(link.getAttribute('href')).toBe('tel:0581166941'));
   const open = jest.spyOn(window, 'open').mockImplementation(() => null);
 
   fireEvent.change(screen.getByLabelText(/name/i), { target: { value: 'Atif' } });

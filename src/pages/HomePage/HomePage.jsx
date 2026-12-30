@@ -68,7 +68,7 @@ const HomePage = () => {
         '@context': 'https://schema.org',
         '@type': 'Locksmith',
         name: BUSINESS.name,
-        telephone: '+971543306586',
+        telephone: BUSINESS.phoneDisplay,
         email: BUSINESS.email,
         foundingDate: BUSINESS.established,
         address: {

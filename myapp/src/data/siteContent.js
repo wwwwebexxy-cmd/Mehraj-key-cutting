@@ -1,7 +1,7 @@
 export const BUSINESS = {
     displayName: 'Mehraj Key Cutting and Lock Fixing',
-    phoneDisplay: '0543306586',
-    phoneLink: 'tel:+971543306586',
+    phoneDisplay: '0581166941',
+    phoneLink: 'tel:0581166941',
     whatsappNumber: '971543306586',
     email: 'mehrajkeycutting@gmail.com',
     established: '2016',
